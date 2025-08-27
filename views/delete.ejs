@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>delete</title>
+</head>
+<body>
+    <form method="POST" action="/user/<%= user.id %>?_method=DELETE">
+     email:  <input type="email" name="email">
+     <br>
+     password: <input type="password" name="password">
+      <button>Delete</button>
+    </form>
+
+    
+</body>
+</html>
